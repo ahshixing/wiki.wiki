@@ -1,4 +1,5 @@
-选自 http://www.xiaojianjian.net/archives/229
+选自 http://www.xiaojianjian.net/archives/229  
+
 代码调用DruidDataSource来管理conn连接，同时声明了ThreadLocal对象来保存每次线程请求所获取的连接，这样可以避免每个new一个JDBCUtils对象，将conn对象放在ThreadLocal对象中缓存起来，下次调用直接从ThreadLocal中获取来实现性能的提高。
 
 ```
