@@ -1,2 +1,2 @@
 Welcome to the wiki!
-*https://github.com/ahshixing/wiki/wiki/Java%E5%BC%80%E5%8F%91%E9%AB%98%E6%80%A7%E8%83%BD%E7%BD%91%E7%AB%99%E9%9C%80%E8%A6%81%E5%85%B3%E6%B3%A8
+* [GitHub](https://github.com/)
